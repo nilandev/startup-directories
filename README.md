@@ -54,6 +54,7 @@ Site name | Link
 | Discover Cloud | https://www.discovercloud.com/become-a-vendor
 | F6S | http://www.f6s.com/
 | Feed My App | https://feedmyapp.com/submit/
+| Findstack | https://www.findstack.com/products/add/new
 | FireSpotting | http://firespotting.com/submit
 | Geek Wire | http://geekwire.com/startup-list/
 | Get App | http://getapp.com/
