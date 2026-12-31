@@ -24,6 +24,7 @@ Site name | Link
 | All Startups | http://www.allstartups.info/Startups/Submit
 | All My Faves | http://www.allmyfaves.com/
 | All Top Startups | http://alltopstartups.com/submit-startup/
+| Altworthy | https://altworthy.com/submit
 | App Advice | http://appadvice.com/page/about-us
 | App Appeal | http://www.appappeal.com/contact/suggest
 | App Rater | https://apprater.net/add/
