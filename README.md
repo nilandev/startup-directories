@@ -23,6 +23,7 @@ Site name | Link
 | Addictive Tips | http://www.addictivetips.com/
 | All Startups | http://www.allstartups.info/Startups/Submit
 | All My Faves | http://www.allmyfaves.com/
+| AffiliList | https://www.affililist.com/submit
 | All Top Startups | http://alltopstartups.com/submit-startup/
 | App Advice | http://appadvice.com/page/about-us
 | App Appeal | http://www.appappeal.com/contact/suggest
